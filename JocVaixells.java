@@ -46,6 +46,7 @@ public static void main(String[] args) {
         pos2 = (int) coord2-'1';
     }
     System.out.println(coordUser+" = Tocat i enfonsat. Enhorabona, has enfonsat el vaixell en "+counter+" intents!!!");
+    System.out.println("Improvements branch");
     System.out.print("  1 2 3 4");
     for(int fila = 0;fila<taulell.length;fila++){
         System.out.println("");
